@@ -116,8 +116,7 @@ const panels = {
   work: [document.getElementById('work')],
   gallery: [document.getElementById('gallery')],
   video: [document.getElementById('video')],
-  about: [document.getElementById('about')],
-  games: [document.getElementById('games')]
+  about: [document.getElementById('about')]
 };
 const videoNav = document.getElementById('video-nav');
 main.before(videoNav);
@@ -183,12 +182,10 @@ const footer = backToTop.parentElement;
 const introStrip = document.querySelector('.intro-strip .wrap');
 function showPage() {
   if (caseDialog.open) caseDialog.close();
-  const [requestedSection, subpage] = location.hash.slice(1).split('/');
-  const section = requestedSection === 'about' && subpage === 'games'
-    ? 'games' : requestedSection;
+  const [section, subpage] = location.hash.slice(1).split('/');
   const category = section === 'gallery' ? categories[0] : categories.find(([route]) => route === subpage);
   const page = section === 'gallery' || (section === 'work' && category)
-    ? 'gallery' : (['work', 'video', 'about', 'games'].includes(section) ? section : 'home');
+    ? 'gallery' : (['work', 'video', 'about'].includes(section) ? section : 'home');
   for (const [name, sections] of Object.entries(panels)) {
     for (const panel of sections) panel.hidden = name !== page;
   }

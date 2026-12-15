@@ -140,36 +140,3 @@ button:focus-visible,a:focus-visible{outline-color:var(--accent)}
 #projects .text-button{margin-top:14px;min-height:44px}
 @media(max-width:680px){#projects>.project{grid-template-columns:minmax(0,1fr);gap:16px}#projects .project-copy{max-width:none}}
 .hero-actions{display:flex;flex-wrap:wrap;gap:12px}
-.game-profile{margin-top:36px;padding:clamp(18px,4vw,40px);background:#171c25;color:#f6f3ed;border-radius:16px}
-.game-profile h3{font-size:clamp(27px,4vw,42px);margin-bottom:24px}
-.game-featured,.game-other{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-.game-featured article{min-width:0;background:#232b37;border:1px solid #424d5f;border-radius:10px;overflow:hidden}
-.game-featured img{display:block;width:100%;height:auto;aspect-ratio:8/3;object-fit:cover}
-.game-featured article>div,.game-other>section{padding:16px}
-.game-profile h4{margin:0 0 8px;font-size:18px}
-.game-type{font-size:13px;color:#e7c788;margin-bottom:5px}
-.game-stat{color:#f2d398;font-weight:700;margin-bottom:7px}
-.game-other{margin-top:24px}
-.game-other>section{border-top:1px solid #555e6d}
-.game-other ul{margin:0;padding-inline-start:1.1em}
-.game-other li+li{margin-top:6px}
-.game-summary{margin-top:20px;padding-top:18px;border-top:1px solid #555e6d;color:#e2e6ec}
-@media(max-width:780px){.game-featured,.game-other{grid-template-columns:minmax(0,1fr)}}
-.game-profile{background:#1b2025;border:1px solid #41454a;padding:clamp(18px,3vw,36px)}
-.game-intro{position:relative;isolation:isolate;overflow:hidden;padding:clamp(22px,4vw,48px);margin-bottom:26px;border:1px solid #605644;border-radius:10px;background:#242725}
-.game-intro::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#242725 23%,#242725f5 46%,#24272560),url("assets/game-wuxia.webp") right center/auto 100% no-repeat;opacity:.8}
-.game-intro h3{margin:0 0 17px;color:#fff5e2;font-size:clamp(32px,5vw,58px);line-height:1.25}
-.game-intro h4{color:#efd19a;font-size:16px}
-.game-intro p{max-width:60ch;line-height:1.85;color:#eee8db}
-.game-featured article{background:#272d33;border-color:#505049}
-.game-featured article>div{padding:clamp(15px,2vw,24px)}
-.game-featured img{border-bottom:1px solid #605644}
-.game-featured h4{font-family:"Source Han Serif SC",serif;font-size:clamp(20px,2.2vw,27px)}
-.game-other{gap:24px}
-.game-other>section{border-color:#605644;padding-inline:0}
-.game-other h4{color:#efd19a}
-.game-other li{color:#e5e3dd;font-size:14px}
-@media(max-width:780px){.game-intro::before{opacity:.4}.game-intro{margin-bottom:18px}}
-.cv-game-link{display:inline-flex;align-items:center;min-height:44px;margin-top:12px;padding:4px 16px;border:1px solid var(--line);border-radius:4px;background:#fff;color:var(--accent);font-size:14px;font-weight:700}
-.cv-game-link:hover{border-color:var(--accent)}
-#games{padding-top:clamp(24px,4vw,48px)}#games .game-profile{margin-top:0}

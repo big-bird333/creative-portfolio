@@ -9,7 +9,7 @@ window.PORTFOLIO = {
       ],
       "src": "assets/078.webp",
       "thumb": "assets/078-thumb.webp",
-      "original": "assets/originals/078.jpg",
+      "original": "assets/078.webp",
       "sourceName": "电子\\电子-品牌游戏机-switch-促销-货架堆货.jpg",
       "width": 1200,
       "height": 1200
@@ -23,7 +23,7 @@ window.PORTFOLIO = {
       ],
       "src": "assets/079.webp",
       "thumb": "assets/079-thumb.webp",
-      "original": "assets/originals/079.jpg",
+      "original": "assets/079.webp",
       "sourceName": "电子\\电子-品牌游戏机-switch-秒杀-仿商店实景.jpg",
       "width": 1080,
       "height": 1080
@@ -37,7 +37,7 @@ window.PORTFOLIO = {
       ],
       "src": "assets/083.webp",
       "thumb": "assets/083-thumb.webp",
-      "original": "assets/originals/083.jpg",
+      "original": "assets/083.webp",
       "sourceName": "电子\\电子-品牌游戏机-switch-秒杀-车辆堆货.jpg",
       "width": 1080,
       "height": 1080
@@ -52,7 +52,7 @@ window.PORTFOLIO = {
       ],
       "src": "assets/015.webp",
       "thumb": "assets/015-thumb.webp",
-      "original": "assets/originals/015.jpg",
+      "original": "assets/015.webp",
       "sourceName": "aigc\\电子-switch-店长免费送-ai.jpg",
       "width": 1080,
       "height": 1080
@@ -66,7 +66,7 @@ window.PORTFOLIO = {
       ],
       "src": "assets/005.webp",
       "thumb": "assets/005-thumb.webp",
-      "original": "assets/originals/005.jpg",
+      "original": "assets/005.webp",
       "sourceName": "aigc\\ai漫画风棒球.jpg",
       "width": 1200,
       "height": 1200
@@ -80,7 +80,7 @@ window.PORTFOLIO = {
       ],
       "src": "assets/006.webp",
       "thumb": "assets/006-thumb.webp",
-      "original": "assets/originals/006.jpg",
+      "original": "assets/006.webp",
       "sourceName": "aigc\\ai车品类目宣传海报.jpg",
       "width": 1200,
       "height": 1200
@@ -94,7 +94,7 @@ window.PORTFOLIO = {
       ],
       "src": "assets/007.webp",
       "thumb": "assets/007-thumb.webp",
-      "original": "assets/originals/007.jpg",
+      "original": "assets/007.webp",
       "sourceName": "aigc\\ai麻将桌子促销图.jpg",
       "width": 1200,
       "height": 1200
@@ -108,7 +108,7 @@ window.PORTFOLIO = {
       ],
       "src": "assets/012.webp",
       "thumb": "assets/012-thumb.webp",
-      "original": "assets/originals/012.jpg",
+      "original": "assets/012.webp",
       "sourceName": "aigc\\工具-钳子-ai车辆堆货.jpg",
       "width": 1200,
       "height": 1200
@@ -122,7 +122,7 @@ window.PORTFOLIO = {
       ],
       "src": "assets/016.webp",
       "thumb": "assets/016-thumb.webp",
-      "original": "assets/originals/016.jpg",
+      "original": "assets/016.webp",
       "sourceName": "aigc\\电子-手机-夸张ai.jpg",
       "width": 1200,
       "height": 1200
@@ -136,7 +136,7 @@ window.PORTFOLIO = {
       ],
       "src": "assets/014.webp",
       "thumb": "assets/014-thumb.webp",
-      "original": "assets/originals/014.jpg",
+      "original": "assets/014.webp",
       "sourceName": "aigc\\玩具-宝可梦卡牌-促销.jpg",
       "width": 1080,
       "height": 1080
@@ -150,7 +150,7 @@ window.PORTFOLIO = {
       ],
       "src": "assets/020.webp",
       "thumb": "assets/020-thumb.webp",
-      "original": "assets/originals/020.jpg",
+      "original": "assets/020.webp",
       "sourceName": "aigc\\食品-促销-ai夸张视觉.jpg",
       "width": 1080,
       "height": 1080
@@ -164,7 +164,7 @@ window.PORTFOLIO = {
       ],
       "src": "assets/022.webp",
       "thumb": "assets/022-thumb.webp",
-      "original": "assets/originals/022.jpg",
+      "original": "assets/022.webp",
       "sourceName": "aigc\\食品-饼-促销.jpg",
       "width": 1200,
       "height": 1200
@@ -179,7 +179,7 @@ window.PORTFOLIO = {
       ],
       "src": "assets/017.webp",
       "thumb": "assets/017-thumb.webp",
-      "original": "assets/originals/017.jpg",
+      "original": "assets/017.webp",
       "sourceName": "aigc\\电子-音响-品牌品-商店堆货.jpg",
       "width": 1080,
       "height": 1080
@@ -194,7 +194,7 @@ window.PORTFOLIO = {
       ],
       "src": "assets/008.webp",
       "thumb": "assets/008-thumb.webp",
-      "original": "assets/originals/008.jpg",
+      "original": "assets/008.webp",
       "sourceName": "aigc\\switch游戏卡带ai堆叠.jpg",
       "width": 1080,
       "height": 1080
@@ -208,7 +208,7 @@ window.PORTFOLIO = {
       ],
       "src": "assets/085.webp",
       "thumb": "assets/085-thumb.webp",
-      "original": "assets/originals/085.jpg",
+      "original": "assets/085.webp",
       "sourceName": "电子\\电子-游戏卡带-仿购物车.jpg",
       "width": 1080,
       "height": 1080
@@ -222,7 +222,7 @@ window.PORTFOLIO = {
       ],
       "src": "assets/070.webp",
       "thumb": "assets/070-thumb.webp",
-      "original": "assets/originals/070.png",
+      "original": "assets/070.webp",
       "sourceName": "电子\\游戏-电子-游戏卡带-多品.png",
       "width": 1448,
       "height": 846
@@ -236,7 +236,7 @@ window.PORTFOLIO = {
       ],
       "src": "assets/080.webp",
       "thumb": "assets/080-thumb.webp",
-      "original": "assets/originals/080.jpg",
+      "original": "assets/080.webp",
       "sourceName": "电子\\电子-品牌游戏机-switch-秒杀-红黄折扣.jpg",
       "width": 960,
       "height": 1200
@@ -250,7 +250,7 @@ window.PORTFOLIO = {
       ],
       "src": "assets/081.webp",
       "thumb": "assets/081-thumb.webp",
-      "original": "assets/originals/081.png",
+      "original": "assets/081.webp",
       "sourceName": "电子\\电子-品牌游戏机-switch-秒杀-红黄折扣.png",
       "width": 1448,
       "height": 846
@@ -264,7 +264,7 @@ window.PORTFOLIO = {
       ],
       "src": "assets/082.webp",
       "thumb": "assets/082-thumb.webp",
-      "original": "assets/originals/082.jpg",
+      "original": "assets/082.webp",
       "sourceName": "电子\\电子-品牌游戏机-switch-秒杀-老板带货-红黄大促风格.jpg",
       "width": 1200,
       "height": 1200
@@ -278,7 +278,7 @@ window.PORTFOLIO = {
       ],
       "src": "assets/087.webp",
       "thumb": "assets/087-thumb.webp",
-      "original": "assets/originals/087.jpg",
+      "original": "assets/087.webp",
       "sourceName": "电子\\电子-游戏机-switch-秒杀-点击引导-黑金中年向风格.jpg",
       "width": 1200,
       "height": 1200
@@ -292,7 +292,7 @@ window.PORTFOLIO = {
       ],
       "src": "assets/089.webp",
       "thumb": "assets/089-thumb.webp",
-      "original": "assets/originals/089.jpg",
+      "original": "assets/089.webp",
       "sourceName": "电子\\电子-运动相机-大疆pocket相机-撞色红黄促销风.jpg",
       "width": 1200,
       "height": 1200
@@ -306,7 +306,7 @@ window.PORTFOLIO = {
       ],
       "src": "assets/077.webp",
       "thumb": "assets/077-thumb.webp",
-      "original": "assets/originals/077.jpg",
+      "original": "assets/077.webp",
       "sourceName": "电子\\电子-品牌手机-美漫促销风.jpg",
       "width": 960,
       "height": 1200
@@ -320,7 +320,7 @@ window.PORTFOLIO = {
       ],
       "src": "assets/088.webp",
       "thumb": "assets/088-thumb.webp",
-      "original": "assets/originals/088.jpg",
+      "original": "assets/088.webp",
       "sourceName": "电子\\电子-游戏机-switch-秒杀-点击引导.jpg",
       "width": 1080,
       "height": 1080
@@ -334,7 +334,7 @@ window.PORTFOLIO = {
       ],
       "src": "assets/086.webp",
       "thumb": "assets/086-thumb.webp",
-      "original": "assets/originals/086.jpg",
+      "original": "assets/086.webp",
       "sourceName": "电子\\电子-游戏机-switch-点击引导.jpg",
       "width": 1200,
       "height": 1200
@@ -348,7 +348,7 @@ window.PORTFOLIO = {
       ],
       "src": "assets/072.webp",
       "thumb": "assets/072-thumb.webp",
-      "original": "assets/originals/072.jpg",
+      "original": "assets/072.webp",
       "sourceName": "电子\\电子-ps5-仿商详.jpg",
       "width": 1200,
       "height": 1200
@@ -362,7 +362,7 @@ window.PORTFOLIO = {
       ],
       "src": "assets/073.webp",
       "thumb": "assets/073-thumb.webp",
-      "original": "assets/originals/073.jpg",
+      "original": "assets/073.webp",
       "sourceName": "电子\\电子-ps5-秒杀.jpg",
       "width": 1200,
       "height": 1200
@@ -376,7 +376,7 @@ window.PORTFOLIO = {
       ],
       "src": "assets/074.webp",
       "thumb": "assets/074-thumb.webp",
-      "original": "assets/originals/074.jpg",
+      "original": "assets/074.webp",
       "sourceName": "电子\\电子-品牌手机-促销.jpg",
       "width": 1080,
       "height": 1080
@@ -390,7 +390,7 @@ window.PORTFOLIO = {
       ],
       "src": "assets/076.webp",
       "thumb": "assets/076-thumb.webp",
-      "original": "assets/originals/076.jpg",
+      "original": "assets/076.webp",
       "sourceName": "电子\\电子-品牌手机-秒杀.jpg",
       "width": 600,
       "height": 600
@@ -404,7 +404,7 @@ window.PORTFOLIO = {
       ],
       "src": "assets/075.webp",
       "thumb": "assets/075-thumb.webp",
-      "original": "assets/originals/075.jpg",
+      "original": "assets/075.webp",
       "sourceName": "电子\\电子-品牌手机-秒杀-促销.jpg",
       "width": 1080,
       "height": 1080
@@ -418,7 +418,7 @@ window.PORTFOLIO = {
       ],
       "src": "assets/084.webp",
       "thumb": "assets/084-thumb.webp",
-      "original": "assets/originals/084.jpg",
+      "original": "assets/084.webp",
       "sourceName": "电子\\电子-品牌耳机-苹果耳机-圣诞.jpg",
       "width": 600,
       "height": 600
@@ -432,7 +432,7 @@ window.PORTFOLIO = {
       ],
       "src": "assets/090.webp",
       "thumb": "assets/090-thumb.webp",
-      "original": "assets/originals/090.jpg",
+      "original": "assets/090.webp",
       "sourceName": "电子\\电子-运动相机-大疆pocket相机-点击引导.jpg",
       "width": 1080,
       "height": 1080
@@ -446,7 +446,7 @@ window.PORTFOLIO = {
       ],
       "src": "assets/042.webp",
       "thumb": "assets/042-thumb.webp",
-      "original": "assets/originals/042.jpg",
+      "original": "assets/042.webp",
       "sourceName": "品牌风格\\电子-大疆品牌无人机-白底-诱导点击.jpg",
       "width": 1080,
       "height": 1080
@@ -460,7 +460,7 @@ window.PORTFOLIO = {
       ],
       "src": "assets/024.webp",
       "thumb": "assets/024-thumb.webp",
-      "original": "assets/originals/024.jpg",
+      "original": "assets/024.webp",
       "sourceName": "品牌联动\\paypay\\paypay联名-小熊猫-夏季.jpg",
       "width": 1080,
       "height": 1080
@@ -474,7 +474,7 @@ window.PORTFOLIO = {
       ],
       "src": "assets/031.webp",
       "thumb": "assets/031-thumb.webp",
-      "original": "assets/originals/031.jpg",
+      "original": "assets/031.webp",
       "sourceName": "品牌联动\\paypay\\paypay联名-风格化-电子多品-可爱动画元素.jpg",
       "width": 1200,
       "height": 1200
@@ -488,7 +488,7 @@ window.PORTFOLIO = {
       ],
       "src": "assets/026.webp",
       "thumb": "assets/026-thumb.webp",
-      "original": "assets/originals/026.jpg",
+      "original": "assets/026.webp",
       "sourceName": "品牌联动\\paypay\\paypay联名-风格化-夏季.jpg",
       "width": 600,
       "height": 600
@@ -502,7 +502,7 @@ window.PORTFOLIO = {
       ],
       "src": "assets/025.webp",
       "thumb": "assets/025-thumb.webp",
-      "original": "assets/originals/025.jpg",
+      "original": "assets/025.webp",
       "sourceName": "品牌联动\\paypay\\paypay联名-风格化-动漫风-促销风.jpg",
       "width": 1080,
       "height": 1080
@@ -516,7 +516,7 @@ window.PORTFOLIO = {
       ],
       "src": "assets/032.webp",
       "thumb": "assets/032-thumb.webp",
-      "original": "assets/originals/032.jpg",
+      "original": "assets/032.webp",
       "sourceName": "品牌联动\\paypay\\paypay联名-风格化-秋季.jpg",
       "width": 1200,
       "height": 1200
@@ -530,7 +530,7 @@ window.PORTFOLIO = {
       ],
       "src": "assets/029.webp",
       "thumb": "assets/029-thumb.webp",
-      "original": "assets/originals/029.jpg",
+      "original": "assets/029.webp",
       "sourceName": "品牌联动\\paypay\\paypay联名-风格化-日本元素促销风格.jpg",
       "width": 1200,
       "height": 1200
@@ -544,7 +544,7 @@ window.PORTFOLIO = {
       ],
       "src": "assets/028.webp",
       "thumb": "assets/028-thumb.webp",
-      "original": "assets/originals/028.jpg",
+      "original": "assets/028.webp",
       "sourceName": "品牌联动\\paypay\\paypay联名-风格化-日本元素-服装多品.jpg",
       "width": 1080,
       "height": 1080
@@ -558,7 +558,7 @@ window.PORTFOLIO = {
       ],
       "src": "assets/027.webp",
       "thumb": "assets/027-thumb.webp",
-      "original": "assets/originals/027.jpg",
+      "original": "assets/027.webp",
       "sourceName": "品牌联动\\paypay\\paypay联名-风格化-撞色多品促销.jpg",
       "width": 1200,
       "height": 1200
@@ -572,7 +572,7 @@ window.PORTFOLIO = {
       ],
       "src": "assets/030.webp",
       "thumb": "assets/030-thumb.webp",
-      "original": "assets/originals/030.jpg",
+      "original": "assets/030.webp",
       "sourceName": "品牌联动\\paypay\\paypay联名-风格化-时令-黑五大促.jpg",
       "width": 1200,
       "height": 1200
@@ -586,7 +586,7 @@ window.PORTFOLIO = {
       ],
       "src": "assets/034.webp",
       "thumb": "assets/034-thumb.webp",
-      "original": "assets/originals/034.jpg",
+      "original": "assets/034.webp",
       "sourceName": "品牌联动\\paypay\\电子-游戏卡带多品-促销风格.jpg",
       "width": 1200,
       "height": 1200
@@ -600,7 +600,7 @@ window.PORTFOLIO = {
       ],
       "src": "assets/023.webp",
       "thumb": "assets/023-thumb.webp",
-      "original": "assets/originals/023.jpg",
+      "original": "assets/023.webp",
       "sourceName": "品牌联动\\paypay\\paypay联名-促销风.jpg",
       "width": 1080,
       "height": 1080
@@ -614,7 +614,7 @@ window.PORTFOLIO = {
       ],
       "src": "assets/033.webp",
       "thumb": "assets/033-thumb.webp",
-      "original": "assets/originals/033.jpg",
+      "original": "assets/033.webp",
       "sourceName": "品牌联动\\paypay\\paypay联名-风格化.jpg",
       "width": 1080,
       "height": 1080
@@ -628,7 +628,7 @@ window.PORTFOLIO = {
       ],
       "src": "assets/035.webp",
       "thumb": "assets/035-thumb.webp",
-      "original": "assets/originals/035.jpg",
+      "original": "assets/035.webp",
       "sourceName": "品牌联动\\松屋食品\\松屋食品联名 (2).jpg",
       "width": 1200,
       "height": 1200
@@ -642,7 +642,7 @@ window.PORTFOLIO = {
       ],
       "src": "assets/037.webp",
       "thumb": "assets/037-thumb.webp",
-      "original": "assets/originals/037.jpg",
+      "original": "assets/037.webp",
       "sourceName": "品牌联动\\松屋食品\\松屋食品联名 (3).jpg",
       "width": 1200,
       "height": 1200
@@ -656,7 +656,7 @@ window.PORTFOLIO = {
       ],
       "src": "assets/038.webp",
       "thumb": "assets/038-thumb.webp",
-      "original": "assets/originals/038.jpg",
+      "original": "assets/038.webp",
       "sourceName": "品牌联动\\松屋食品\\松屋食品联名 (4).jpg",
       "width": 1200,
       "height": 1200
@@ -670,7 +670,7 @@ window.PORTFOLIO = {
       ],
       "src": "assets/039.webp",
       "thumb": "assets/039-thumb.webp",
-      "original": "assets/originals/039.jpg",
+      "original": "assets/039.webp",
       "sourceName": "品牌联动\\松屋食品\\松屋食品联名.jpg",
       "width": 1200,
       "height": 1200
@@ -684,7 +684,7 @@ window.PORTFOLIO = {
       ],
       "src": "assets/040.webp",
       "thumb": "assets/040-thumb.webp",
-      "original": "assets/originals/040.png",
+      "original": "assets/040.webp",
       "sourceName": "品牌联动\\松屋食品\\松屋食品联名.png",
       "width": 1448,
       "height": 846
@@ -698,7 +698,7 @@ window.PORTFOLIO = {
       ],
       "src": "assets/036.webp",
       "thumb": "assets/036-thumb.webp",
-      "original": "assets/originals/036.png",
+      "original": "assets/036.webp",
       "sourceName": "品牌联动\\松屋食品\\松屋食品联名 (2).png",
       "width": 1448,
       "height": 846
@@ -712,7 +712,7 @@ window.PORTFOLIO = {
       ],
       "src": "assets/054.webp",
       "thumb": "assets/054-thumb.webp",
-      "original": "assets/originals/054.jpg",
+      "original": "assets/054.webp",
       "sourceName": "时令大字报\\大字报-日本元素-白底 (2).jpg",
       "width": 1200,
       "height": 1200
@@ -726,7 +726,7 @@ window.PORTFOLIO = {
       ],
       "src": "assets/055.webp",
       "thumb": "assets/055-thumb.webp",
-      "original": "assets/originals/055.jpg",
+      "original": "assets/055.webp",
       "sourceName": "时令大字报\\大字报-日本元素-白底.jpg",
       "width": 1080,
       "height": 1080
@@ -740,7 +740,7 @@ window.PORTFOLIO = {
       ],
       "src": "assets/053.webp",
       "thumb": "assets/053-thumb.webp",
-      "original": "assets/originals/053.jpg",
+      "original": "assets/053.webp",
       "sourceName": "时令大字报\\大字报-彩虹色-日本元素.jpg",
       "width": 1080,
       "height": 1080
@@ -754,7 +754,7 @@ window.PORTFOLIO = {
       ],
       "src": "assets/052.webp",
       "thumb": "assets/052-thumb.webp",
-      "original": "assets/originals/052.jpg",
+      "original": "assets/052.webp",
       "sourceName": "时令大字报\\大字报-彩色萌萌风格.jpg",
       "width": 1080,
       "height": 1080
@@ -768,7 +768,7 @@ window.PORTFOLIO = {
       ],
       "src": "assets/057.webp",
       "thumb": "assets/057-thumb.webp",
-      "original": "assets/originals/057.jpg",
+      "original": "assets/057.webp",
       "sourceName": "时令大字报\\大字报-时令-万圣节.jpg",
       "width": 1080,
       "height": 1080
@@ -782,7 +782,7 @@ window.PORTFOLIO = {
       ],
       "src": "assets/051.webp",
       "thumb": "assets/051-thumb.webp",
-      "original": "assets/originals/051.jpg",
+      "original": "assets/051.webp",
       "sourceName": "时令大字报\\大字报-仿购物袋.jpg",
       "width": 1080,
       "height": 1080
@@ -796,7 +796,7 @@ window.PORTFOLIO = {
       ],
       "src": "assets/058.webp",
       "thumb": "assets/058-thumb.webp",
-      "original": "assets/originals/058.jpg",
+      "original": "assets/058.webp",
       "sourceName": "时令大字报\\大字报-时令-狗狗日.jpg",
       "width": 1200,
       "height": 1200
@@ -810,7 +810,7 @@ window.PORTFOLIO = {
       ],
       "src": "assets/059.webp",
       "thumb": "assets/059-thumb.webp",
-      "original": "assets/originals/059.jpg",
+      "original": "assets/059.webp",
       "sourceName": "时令大字报\\大字报-时令-猫猫日.jpg",
       "width": 1080,
       "height": 1080
@@ -824,7 +824,7 @@ window.PORTFOLIO = {
       ],
       "src": "assets/048.webp",
       "thumb": "assets/048-thumb.webp",
-      "original": "assets/originals/048.jpg",
+      "original": "assets/048.webp",
       "sourceName": "时令大字报\\大字报-ai可爱猫猫.jpg",
       "width": 1080,
       "height": 1080
@@ -838,7 +838,7 @@ window.PORTFOLIO = {
       ],
       "src": "assets/060.webp",
       "thumb": "assets/060-thumb.webp",
-      "original": "assets/originals/060.jpg",
+      "original": "assets/060.webp",
       "sourceName": "时令大字报\\大字报-植物庭院多品-ai风格.jpg",
       "width": 1200,
       "height": 1200
@@ -852,7 +852,7 @@ window.PORTFOLIO = {
       ],
       "src": "assets/061.webp",
       "thumb": "assets/061-thumb.webp",
-      "original": "assets/originals/061.jpg",
+      "original": "assets/061.webp",
       "sourceName": "时令大字报\\大字报-简约花草.jpg",
       "width": 600,
       "height": 600
@@ -866,7 +866,7 @@ window.PORTFOLIO = {
       ],
       "src": "assets/063.webp",
       "thumb": "assets/063-thumb.webp",
-      "original": "assets/originals/063.jpg",
+      "original": "assets/063.webp",
       "sourceName": "时令大字报\\大字报-花、蝴蝶.jpg",
       "width": 1080,
       "height": 1080
@@ -880,7 +880,7 @@ window.PORTFOLIO = {
       ],
       "src": "assets/062.webp",
       "thumb": "assets/062-thumb.webp",
-      "original": "assets/originals/062.jpg",
+      "original": "assets/062.webp",
       "sourceName": "时令大字报\\大字报-绘画风.jpg",
       "width": 1080,
       "height": 1080
@@ -894,7 +894,7 @@ window.PORTFOLIO = {
       ],
       "src": "assets/050.webp",
       "thumb": "assets/050-thumb.webp",
-      "original": "assets/originals/050.jpg",
+      "original": "assets/050.webp",
       "sourceName": "时令大字报\\大字报-ai美漫风.jpg",
       "width": 1200,
       "height": 1200
@@ -908,7 +908,7 @@ window.PORTFOLIO = {
       ],
       "src": "assets/064.webp",
       "thumb": "assets/064-thumb.webp",
-      "original": "assets/originals/064.jpg",
+      "original": "assets/064.webp",
       "sourceName": "时令大字报\\时令-大字报-冬季.jpg",
       "width": 1080,
       "height": 1080
@@ -922,7 +922,7 @@ window.PORTFOLIO = {
       ],
       "src": "assets/065.webp",
       "thumb": "assets/065-thumb.webp",
-      "original": "assets/originals/065.jpg",
+      "original": "assets/065.webp",
       "sourceName": "时令大字报\\时令-大字报-年末.jpg",
       "width": 600,
       "height": 600
@@ -936,7 +936,7 @@ window.PORTFOLIO = {
       ],
       "src": "assets/049.webp",
       "thumb": "assets/049-thumb.webp",
-      "original": "assets/originals/049.jpg",
+      "original": "assets/049.webp",
       "sourceName": "时令大字报\\大字报-ai建筑风促销.jpg",
       "width": 1080,
       "height": 1080
@@ -950,7 +950,7 @@ window.PORTFOLIO = {
       ],
       "src": "assets/056.webp",
       "thumb": "assets/056-thumb.webp",
-      "original": "assets/originals/056.jpg",
+      "original": "assets/056.webp",
       "sourceName": "时令大字报\\大字报-日本街景实景.jpg",
       "width": 1080,
       "height": 1080
@@ -964,7 +964,7 @@ window.PORTFOLIO = {
       ],
       "src": "assets/001.webp",
       "thumb": "assets/001-thumb.webp",
-      "original": "assets/originals/001.png",
+      "original": "assets/001.webp",
       "sourceName": "aigc\\ai人模折叠床1.png",
       "width": 1200,
       "height": 1200
@@ -978,7 +978,7 @@ window.PORTFOLIO = {
       ],
       "src": "assets/002.webp",
       "thumb": "assets/002-thumb.webp",
-      "original": "assets/originals/002.jpg",
+      "original": "assets/002.webp",
       "sourceName": "aigc\\ai人模折叠床2.jpg",
       "width": 1200,
       "height": 1200
@@ -992,7 +992,7 @@ window.PORTFOLIO = {
       ],
       "src": "assets/011.webp",
       "thumb": "assets/011-thumb.webp",
-      "original": "assets/originals/011.jpg",
+      "original": "assets/011.webp",
       "sourceName": "aigc\\宠物-宠物窝-对比-ai画风.jpg",
       "width": 1200,
       "height": 1200
@@ -1006,7 +1006,7 @@ window.PORTFOLIO = {
       ],
       "src": "assets/003.webp",
       "thumb": "assets/003-thumb.webp",
-      "original": "assets/originals/003.jpg",
+      "original": "assets/003.webp",
       "sourceName": "aigc\\ai北面品牌背包促销.jpg",
       "width": 1200,
       "height": 1200
@@ -1020,7 +1020,7 @@ window.PORTFOLIO = {
       ],
       "src": "assets/018.webp",
       "thumb": "assets/018-thumb.webp",
-      "original": "assets/originals/018.png",
+      "original": "assets/018.webp",
       "sourceName": "aigc\\男包-登山包-促销.png",
       "width": 1200,
       "height": 1200
@@ -1034,7 +1034,7 @@ window.PORTFOLIO = {
       ],
       "src": "assets/043.webp",
       "thumb": "assets/043-thumb.webp",
-      "original": "assets/originals/043.jpg",
+      "original": "assets/043.webp",
       "sourceName": "品牌风格\\男包-北面品牌包-夏季.jpg",
       "width": 1200,
       "height": 1200
@@ -1048,7 +1048,7 @@ window.PORTFOLIO = {
       ],
       "src": "assets/041.webp",
       "thumb": "assets/041-thumb.webp",
-      "original": "assets/originals/041.jpg",
+      "original": "assets/041.webp",
       "sourceName": "品牌风格\\户外-品牌帐篷-实景感.jpg",
       "width": 1080,
       "height": 1080
@@ -1062,7 +1062,7 @@ window.PORTFOLIO = {
       ],
       "src": "assets/093.webp",
       "thumb": "assets/093-thumb.webp",
-      "original": "assets/originals/093.jpg",
+      "original": "assets/093.webp",
       "sourceName": "电子\\运动-高尔夫球包-实景风格化-折扣.jpg",
       "width": 1200,
       "height": 1200
@@ -1076,7 +1076,7 @@ window.PORTFOLIO = {
       ],
       "src": "assets/091.webp",
       "thumb": "assets/091-thumb.webp",
-      "original": "assets/originals/091.jpg",
+      "original": "assets/091.webp",
       "sourceName": "电子\\男包-质感-促销.jpg",
       "width": 1200,
       "height": 1200
@@ -1090,7 +1090,7 @@ window.PORTFOLIO = {
       ],
       "src": "assets/019.webp",
       "thumb": "assets/019-thumb.webp",
-      "original": "assets/originals/019.jpg",
+      "original": "assets/019.webp",
       "sourceName": "aigc\\男鞋-折扣-运动风-品牌鞋.jpg",
       "width": 1080,
       "height": 1080
@@ -1104,7 +1104,7 @@ window.PORTFOLIO = {
       ],
       "src": "assets/044.webp",
       "thumb": "assets/044-thumb.webp",
-      "original": "assets/originals/044.jpg",
+      "original": "assets/044.webp",
       "sourceName": "品牌风格\\男鞋-高级感-促销风1.jpg",
       "width": 600,
       "height": 600
@@ -1118,7 +1118,7 @@ window.PORTFOLIO = {
       ],
       "src": "assets/045.webp",
       "thumb": "assets/045-thumb.webp",
-      "original": "assets/originals/045.jpg",
+      "original": "assets/045.webp",
       "sourceName": "品牌风格\\男鞋-高级感-促销风2.jpg",
       "width": 1080,
       "height": 1080
@@ -1132,7 +1132,7 @@ window.PORTFOLIO = {
       ],
       "src": "assets/021.webp",
       "thumb": "assets/021-thumb.webp",
-      "original": "assets/originals/021.jpg",
+      "original": "assets/021.webp",
       "sourceName": "aigc\\食品-水果-梨-促销.jpg",
       "width": 1200,
       "height": 1200
@@ -1146,7 +1146,7 @@ window.PORTFOLIO = {
       ],
       "src": "assets/009.webp",
       "thumb": "assets/009-thumb.webp",
-      "original": "assets/originals/009.png",
+      "original": "assets/009.webp",
       "sourceName": "aigc\\促销海报-漫画风.png",
       "width": 1200,
       "height": 1200
@@ -1160,7 +1160,7 @@ window.PORTFOLIO = {
       ],
       "src": "assets/046.webp",
       "thumb": "assets/046-thumb.webp",
-      "original": "assets/originals/046.jpg",
+      "original": "assets/046.webp",
       "sourceName": "新建文件夹\\工具-电动自行车-动漫风格.jpg",
       "width": 1200,
       "height": 1200
@@ -1174,7 +1174,7 @@ window.PORTFOLIO = {
       ],
       "src": "assets/004.webp",
       "thumb": "assets/004-thumb.webp",
-      "original": "assets/originals/004.png",
+      "original": "assets/004.webp",
       "sourceName": "aigc\\ai漫画风庭院储物箱.png",
       "width": 1200,
       "height": 1200
@@ -1188,7 +1188,7 @@ window.PORTFOLIO = {
       ],
       "src": "assets/067.webp",
       "thumb": "assets/067-thumb.webp",
-      "original": "assets/originals/067.png",
+      "original": "assets/067.webp",
       "sourceName": "漫画质感\\4657924116545487367.png",
       "width": 1080,
       "height": 1080
@@ -1202,7 +1202,7 @@ window.PORTFOLIO = {
       ],
       "src": "assets/068.webp",
       "thumb": "assets/068-thumb.webp",
-      "original": "assets/originals/068.png",
+      "original": "assets/068.webp",
       "sourceName": "漫画质感\\6798844391277009748.png",
       "width": 1200,
       "height": 1200
@@ -1216,7 +1216,7 @@ window.PORTFOLIO = {
       ],
       "src": "assets/047.webp",
       "thumb": "assets/047-thumb.webp",
-      "original": "assets/originals/047.jpg",
+      "original": "assets/047.webp",
       "sourceName": "新建文件夹\\工具-蓝黄撞色-大促.jpg",
       "width": 1200,
       "height": 1200
@@ -1230,7 +1230,7 @@ window.PORTFOLIO = {
       ],
       "src": "assets/071.webp",
       "thumb": "assets/071-thumb.webp",
-      "original": "assets/originals/071.jpg",
+      "original": "assets/071.webp",
       "sourceName": "电子\\玩具-宝可梦卡牌-折扣撞色促销风.jpg",
       "width": 1080,
       "height": 1080
@@ -1244,7 +1244,7 @@ window.PORTFOLIO = {
       ],
       "src": "assets/069.webp",
       "thumb": "assets/069-thumb.webp",
-      "original": "assets/originals/069.jpg",
+      "original": "assets/069.webp",
       "sourceName": "电子\\宝可梦卡片-促销风格-时令.jpg",
       "width": 1200,
       "height": 1200
@@ -1258,7 +1258,7 @@ window.PORTFOLIO = {
       ],
       "src": "assets/010.webp",
       "thumb": "assets/010-thumb.webp",
-      "original": "assets/originals/010.jpg",
+      "original": "assets/010.webp",
       "sourceName": "aigc\\大字报-毛绒质感-ai画风.jpg",
       "width": 1080,
       "height": 1080
