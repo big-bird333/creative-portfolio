@@ -13,11 +13,12 @@ lightbox.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'){e.preventDefault
 const videoCategories = window.PORTFOLIO_VIDEO_CATEGORIES;
 
 function projectVideos(project) {
-  return videoCategories.find(category => category.id === project.videoCategory)?.videos ?? [];
+  const group = videoCategories.find(category => category.id === project.videoCategory);
+  return group ? group.videos : [];
 }
 
 function appendSummary(target, project) {
-  target.replaceChildren();
+  target.textContent = '';
   project.summary.split(/(AI人模库、场景库和提示词库|约14天缩短至5–7天)/).forEach((part, index) => {
     target.append(index % 2 ? el('strong', '', part) : part);
   });
@@ -28,7 +29,7 @@ function openCase(project) {
   document.getElementById('case-kicker').textContent = project.kicker;
   appendSummary(document.getElementById('case-summary'), project);
   const notes = document.getElementById('case-notes');
-  notes.replaceChildren();
+  notes.textContent = '';
   notes.classList.toggle('four-notes', project.notes.length === 4);
   for (const [title, description] of project.notes) {
     const note = el('div');
@@ -37,7 +38,7 @@ function openCase(project) {
   }
   const media = document.getElementById('case-images');
   const more = document.getElementById('case-video-link');
-  media.replaceChildren();
+  media.textContent = '';
   media.classList.toggle('case-videos', Boolean(project.videoCategory));
   more.hidden = !project.videoCategory;
   if (project.videoCategory) {
@@ -91,7 +92,7 @@ for (const project of data.projects) {
   document.getElementById(destination).append(article);
 }
 let currentCategory='全部';const grid=document.getElementById('gallery-grid');
-function renderGallery(){const endIds = [78, 79, 83]; const categoryItems = currentCategory === '全部' ? [...data.images.filter(item => !endIds.includes(item.id)), ...endIds.map(id => byId.get(id))] : data.images.filter(item => item.tags.includes(currentCategory)); const items = [...categoryItems.filter(item => item.width === item.height), ...categoryItems.filter(item => item.width !== item.height)];grid.replaceChildren();items.forEach(item=>{const b=el('button','gallery-item');b.type='button';b.setAttribute('aria-label','放大作品：'+item.title);b.append(image(item,true));b.onclick=()=>openImage(item,items);grid.append(b);});document.querySelectorAll('.filters button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.category===currentCategory)));}
+function renderGallery(){const endIds = [78, 79, 83]; const categoryItems = currentCategory === '全部' ? [...data.images.filter(item => !endIds.includes(item.id)), ...endIds.map(id => byId.get(id))] : data.images.filter(item => item.tags.includes(currentCategory)); const items = [...categoryItems.filter(item => item.width === item.height), ...categoryItems.filter(item => item.width !== item.height)];grid.textContent = '';items.forEach(item=>{const b=el('button','gallery-item');b.type='button';b.setAttribute('aria-label','放大作品：'+item.title);b.append(image(item,true));b.onclick=()=>openImage(item,items);grid.append(b);});document.querySelectorAll('.filters button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.category===currentCategory)));}
 const categories = [
   ['all', '全部作品'], ['electronics', '电子商品'], ['campaigns', '品牌联名'],
   ['seasonal', '大字报'], ['aigc', 'AIGC'], ['other', '其他商品']
@@ -167,7 +168,7 @@ function showVideos(subpage) {
     else link.removeAttribute('aria-current');
   }
   pauseVideos(videoItems);
-  videoItems.replaceChildren();
+  videoItems.textContent = '';
   if (featured) return;
   if (!category.videos.length) {
     videoItems.append(el('p', 'video-placeholder', '这个分类暂未添加作品。'));
@@ -180,9 +181,9 @@ function showVideos(subpage) {
 const backToTop = document.getElementById('back-to-top');
 const footer = backToTop.parentElement;
 const introStrip = document.querySelector('.intro-strip .wrap');
-function showPage() {
+function showPage(hash) {
   if (caseDialog.open) caseDialog.close();
-  const [section, subpage] = location.hash.slice(1).split('/');
+  const [section, subpage] = hash.slice(1).split('/');
   const category = section === 'gallery' ? categories[0] : categories.find(([route]) => route === subpage);
   const page = section === 'gallery' || (section === 'work' && category)
     ? 'gallery' : (['work', 'video', 'about'].includes(section) ? section : 'home');
@@ -212,22 +213,36 @@ function showPage() {
     pauseVideos(videoProjects);
   }
   if (page !== 'work') pauseVideos(document.getElementById('projects'));
-  window.scrollTo({top: 0, behavior: 'instant'});
+  window.scrollTo(0, 0);
 }
-window.addEventListener('hashchange', showPage);
-for (const nav of [mainNav, workNav, videoNav]) {
-  nav.addEventListener('click', event => {
-    const link = event.target.closest('a');
-    if (!link || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-    link.getAnimations().filter(animation => animation.id === 'nav-press')
-      .forEach(animation => animation.cancel());
-    link.animate(
-      [{transform: 'translateY(2px) scale(.97)'}, {transform: 'none'}],
-      {id: 'nav-press', duration: 180, easing: 'ease-out'}
-    );
-  });
+let displayedHash;
+function syncPage() {
+  if (displayedHash === location.hash) return;
+  showPage(location.hash);
+  displayedHash = location.hash;
 }
-showPage();
+window.addEventListener('hashchange', syncPage);
+window.addEventListener('popstate', syncPage);
+window.addEventListener('pageshow', syncPage);
+document.addEventListener('click', event => {
+  const link = event.target.closest('a[href^="#"]');
+  if (!link || event.defaultPrevented || event.button > 0 || event.metaKey ||
+      event.ctrlKey || event.shiftKey || event.altKey) return;
+  const hash = link.hash;
+  if (!/^#(home|work|video|about|gallery)(\/|$)/.test(hash)) return;
+  event.preventDefault();
+  if (location.hash !== hash) {
+    try { history.pushState(null, '', hash); }
+    catch (error) { location.hash = hash; }
+  }
+  showPage(hash);
+  displayedHash = hash;
+  if (link.closest('nav') && link.animate && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    link.animate([{transform: 'translateY(2px) scale(.97)'}, {transform: 'none'}],
+      {duration: 180, easing: 'ease-out'});
+  }
+});
+syncPage();
 caseDialog.addEventListener('close', () => pauseVideos(caseDialog));
 document.getElementById('case-video-link').addEventListener('click', () => caseDialog.close());
 [caseDialog,lightbox].forEach(d=>{d.querySelector('.close').onclick=()=>d.close();d.addEventListener('close',syncLock);d.addEventListener('click',e=>{if(e.target===d){const r=d.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)d.close();}});});
